@@ -1,9 +1,9 @@
 This is a cool project
 
-![](coolproject/login.png)
-![](coolproject/main.png)
-![](coolproject/pick_date.png)
-![](coolproject/write_journal.png)
-![](coolproject/exsiting_journals.png)
-![](coolproject/worklist.png)
-![](coolproject/community.png)
+![alt text](coolproject/login.png)
+![alt text](coolproject/main.png)
+![alt text](coolproject/pick_date.png)
+![alt text](coolproject/write_journal.png)
+![alt text](coolproject/exsiting_journals.png)
+![alt text](coolproject/worklist.png)
+![alt text](coolproject/community.png)
